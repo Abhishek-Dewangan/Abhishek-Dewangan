@@ -1,131 +1,135 @@
-<p align="center"><img height='350px' width="100%" src="./Image/js-gif.gif"></p>
-
-<h2 align="center">
-  Hey there 👋 I'm <a href="https://abhishekdewanganportfolio.netlify.app/" target="_blank" rel="noopener noreferrer">Abhishek Dewangan</a>!
-</h2>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Passionate%20Coder;&center=true&width=500&height=50">
+  <img src="./Image/banner.svg" alt="Abhishek Dewangan — Software Engineer" width="100%" />
 </p>
 
-<h2 align="center" margin-top={0}> :card_file_box: About Me</h2>
-<h4 align='center'>👋 Highly skilled and motivated MERN developer with more than a year of experience in building robust web applications.
-Proficient in the full software development life cycle, from planning and design to deployment and maintenance.
-Collaborative team player with strong problem-solving abilities and effective communication skills. Experienced in Python,
-Django, and PostgreSQL, having applied these technologies in a project at my current company. Passionate about
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=67E8F9&center=true&vCenter=true&width=760&lines=Software+Engineer+%7C+Backend+Engineer+%7C+Cloud+%26+GenAI;I+build+systems+that+stay+fast%2C+secure+%26+reliable+at+scale;Turning+complex+data+into+high-impact+products" alt="Typing animation: Software Engineer, Backend Engineer, Cloud & GenAI" />
+</p>
 
-continuouslearning and staying up-to-date with the latest advancementsin the MERN stack. Dedicated to delivering high-
-quality solutions and enhancing development processesthrough innovative approaches.</h4>
+<p align="center">
+  <b>I build scalable backend systems, cloud-native platforms, and AI-powered products — turning complex data into reliable, high-impact experiences.</b>
+</p>
 
-<h4>💼 What I do:</h4>
-  <p align="justify" margin-right={1em}>I specialize in building responsive and interactive front-end interfaces using React.js, HTML, CSS, and JavaScript, complemented by robust backend systems with Node.js, Express.js, and RESTful APIs. My expertise includes designing and optimizing databases with MongoDB and PostgreSQL, implementing seamless state management using Redux, and automating workflows with Puppeteer for advanced data extraction and web crawling. I excel in API integration, writing daily run scripts on AWS Lambda with CloudWatch, and leveraging AWS services like EC2, S3, and Lambda to deploy secure and scalable web applications. Proficient in end-to-end web development, I craft engaging user interfaces and efficient backend architectures. Additionally, I develop and deploy applications using Python and Django for modern, efficient solutions, combining my technical versatility with a passion for delivering impactful digital experiences.
+<p align="center">
+  <a href="https://abhishekdewanganportfolio.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/abhishek-dewangan-319345218/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:abhishekdewangan06@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Abhishek-Dewangan" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="tel:+918770189098"><img src="https://img.shields.io/badge/Phone-+91_87701_89098-1E293B?style=for-the-badge&logo=phone&logoColor=67E8F9" alt="Phone" /></a>
+</p>
 
+<p align="center">
+  🔭 <b>Currently:</b> Software Engineer at <a href="https://tricog.com/"><b>Tricog</b></a> &nbsp;·&nbsp; 🧠 Building with LLMs, prompt engineering &amp; AI-assisted workflows &nbsp;·&nbsp; 📍 Bengaluru, India
+</p>
 
-  <h4>🌱 Always learning: </h4>
-    I believe in staying up-to-date with the latest trends and continuously honing my skills. Currently, I'm diving deeper into DevOps, cloud technologies, and exploring ways to optimize application performance.
-  
-  <h4>🚀 Open to collaboration: </h4>
-    I'm open to collaborating on exciting projects that push the boundaries of web development. If you're interested in working together or have any ideas to discuss, feel free to reach out!
-  
-  <h4>💬 Let's connect: </h4>
-    I'm a firm believer in the power of knowledge sharing. Don't hesitate to explore my repositories and share your thoughts. I'm looking forward to connecting with fellow developers and exchanging insights.
-  
-  <h4>🎯 Passionate about impact: </h4>
-    My goal is to create applications that solve real-world problems and positively impact people's lives. With every line of code, I strive to make a difference.
-  
-  Happy coding and exploring! 🚀</p>
+---
 
-  <div align="center"><img src="./Image/fullstack.gif"/></div>
-  <br/>
-  <!-- - ⚡ Fun fact: Hot water will turn into ice faster than cold water. -->
-   <br>
-<div align='center'>
+## ⚡ Impact at a Glance
 
-  <!-- ![age](https://img.shields.io/badge/age-25-blue&height="20") -->
+<p align="center">
+  <img src="./Image/impact.svg" alt="Impact highlights: 4+ years experience, 90:10 SLA routing, AI pricing engine, multi-channel inventory platform" width="100%" />
+</p>
 
-![living](https://img.shields.io/badge/living-Bilaspur,Chhattisgarh-maroon)
-![focus](https://img.shields.io/badge/focus-SoftwareDevelopment-teal)
+---
 
-</div>
+## 🧰 Tech I Ship With
 
-<h3 align='center'> 🔍 Find me here </h3>
-<div align='center'>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,express,react,redux,tailwind,postgres,mongodb,aws,linux,git,githubactions,nginx,openai&perline=8&theme=dark" alt="Tech stack icons" />
+</p>
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn--informational?style=flat&logo=linkedin&logoColor=blue&color=blue)](https://www.linkedin.com/in/abhishek-dewangan-319345218/)
-[![Portfolio Badge](https://img.shields.io/badge/Portfolio--informational?style=flat&logo=portfolio&logoColor=white&color=red)](https://abhishekdewanganportfolio.netlify.app/)
-[![Medium Badge](https://img.shields.io/badge/Medium--informational?style=flat&logo=medium&logoColor=black&color=white)](https://medium.com/@callmeabhi1997)
-[![GitHub Badge](https://img.shields.io/badge/GitHub--informational?style=flat&logo=github&logoColor=white&color=blue)](https://github.com/Abhishek-Dewangan)
-[![Leetcode Badge](https://img.shields.io/badge/Leetcode--informational?style=flat&logo=leetcode&logoColor=yellow&color=yellow)](https://leetcode.com/callmeabhi1997/)
-[![HackerRank Badge](https://img.shields.io/badge/HackerRank--green?style=flat&logo=hackerrank&logoColor=white&color=green)](https://www.hackerrank.com/callmeabhi1997)
+| **Area** | **Stack** |
+| :-- | :-- |
+| 💻 **Languages** | `JavaScript (ES6+)` `TypeScript` `Python` `SQL` |
+| ⚙️ **Backend** | `Node.js` `Express.js` `REST APIs` `Microservices` `Backend-for-Frontend` `JWT` `Authentication & Authorization` |
+| 🎨 **Frontend** | `React.js` `Redux` `Redux Toolkit` `HTML5` `CSS3` `Tailwind CSS` `Bootstrap` `Material UI` `Responsive Design` |
+| 🗄️ **Databases** | `PostgreSQL` `MongoDB` `Sequelize ORM` `Mongoose ODM` `Database Design` `Query Optimization` `Indexing` |
+| ☁️ **Cloud & DevOps** | `AWS EC2` `AWS Lambda` `AWS S3` `API Gateway` `CloudWatch` `Linux` `Git` `GitHub Actions` `Nginx` `PM2` `CI/CD` |
+| 🧠 **GenAI & AI Dev** | `LLM APIs` `OpenAI API` `Prompt Engineering` `AI-Assisted Development` `Claude Code` `Cursor AI` `ChatGPT` |
+| 🤖 **Automation** | `Puppeteer` `n8n` `Third-Party API Integration` `Data Extraction` `Workflow Automation` |
+| 🏗️ **Architecture** | `System Design` `Distributed Systems` `Event-Driven Architecture` `API Design` `Scalable Systems` `Auth Security` `Performance Optimization` |
 
-</div>
+---
 
-<h2 align='center'> :pencil: Technical Skills</h2>
+## 💼 Career Snapshot
 
-<div align='center' style="display: flex;">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" />
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens" />
-  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MongoDB-2e542d?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-0064FF?style=for-the-badge&logo=java&logoColor=black" />
-  <img src="https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101" />
-  <img src="https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-9400d3?style=for-the-badge&logo=bootstrap&logoColor=violet" />
-  <img src="https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white" />
-</div>
-<br/>
-<div align='center' style="display: flex;">
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-</div>
-<br/>
-<h2 align='center'> 🤝 Soft Skills</h2>
-<div align='center' style="display: flex;">
-<img src="https://img.shields.io/badge/Communication-0078d7.svg?style=for-the-badge&logo=communication&logoColor=white" />
-  <img src="https://img.shields.io/badge/Problem%20Solving-100000?style=for-the-badge&logo=problemsolving&logoColor=white" />
-  <img src="https://img.shields.io/badge/Team%20Work-430098?style=for-the-badge&logo=teamwork&logoColor=white" />
-  <img src="https://img.shields.io/badge/Time%20Managment-000000?style=for-the-badge&logo=timemanagment&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adaptability-pink.svg?style=for-the-badge&logo=adaptability&logoColor=#00C7B7" />
-  <img src="https://img.shields.io/badge/Continuous%20Learning-FF6C37?style=for-the-badge&logo=continuouslearning&logoColor=white" />
-  </div>
-</div>
+| **Period** | **Role** | **Company** | **One-line impact** |
+| :-- | :-- | :-- | :-- |
+| `Aug 2026 – Present` | **Software Engineer** | [Tricog](https://tricog.com/) | Securing auth, fixing VAPT gaps &amp; tuning APIs for reliability |
+| `Nov 2023 – Jul 2026` | **Software Developer** | [Goat Brand Labs](https://www.linkedin.com/company/goatbrandlabs/) | Built a multi-channel inventory platform, BFF APIs &amp; an AI pricing engine |
+| `Apr 2023 – Oct 2023` | **Software Engineer** | [CrioDo](https://www.linkedin.com/company/criodo/) | Improved production stability &amp; data consistency |
+| `Jan 2022 – Mar 2023` | **Full Stack Developer Trainee** | [Masai School](https://www.linkedin.com/school/masai-school/) | Shipped full-stack apps, REST APIs &amp; deployment workflows |
+
+<details>
+<summary><b>💼 View detailed experience &amp; achievements</b></summary>
 <br/>
 
-<h2 align='center'>📊 My Github Stats</h2>
+### 🩺 Software Engineer · Tricog
+**`Aug 2026 – Present`**
 
-<div style="display: flex;">
-    <img width="450px" height="200px" alt="Abhishek's Github Stats" src="https://github-readme-stats.vercel.app/api?username=Abhishek-Dewangan&show_icons=true&count_private=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" />
-    <img width="300px" height="200px" alt="Abhishek-Dewangan's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-Dewangan&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" />
-</div>
-<!-- <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level. -->
+- Engineered a **90:10 fresh-to-stale case assignment strategy** to optimize queue prioritization and minimize SLA risks.
+- Implemented **refresh-token authentication, token rotation, and secure session lifecycle management** — strengthening authentication security and preventing unauthorized access.
+- Identified and remediated multiple **VAPT vulnerabilities**, closing security gaps and mitigating authentication risks.
+- Optimized backend API performance through **database query tuning** and efficient data processing techniques.
+- Improved production reliability with **structured logging, centralized error handling, and monitoring mechanisms**.
 
-  <!-- <h2 align='center'>ℹ &nbsp;Github Info</h2> -->
+### 🛒 Software Developer · Goat Brand Labs
+**`Nov 2023 – Jul 2026` · `Bengaluru, India`**
 
-<div>
-  <p align='center'><b> :balance_scale: Github Profile Details</b></p><br/>
-  <p align="center"><img width="800px" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abhishek-Dewangan&theme=github_dark" alt="Abhishek-Dewangan" align = "center"/></p>
-</div>
-<!-- 
-<div>
-  <p align='center'><b>📊 Github Contribution Graph</b></p><br/>
-  <p align="center"<a href="#"><img src="https://activity-graph.herokuapp.com/graph?username=Abhishek-Dewangan&bg_color=0D1117&color=e05397&line=e05397&point=FFFFFF&hide_border=true&" alt="Abhishek-Dewangan's Activity Graph"/></a></p>
-</div> -->
+- Architected a **multi-channel inventory management platform** centralizing sales, orders, inventory tracking, demand forecasting, and replenishment across marketplaces.
+- Designed scalable **BFF APIs and microservices architecture** to streamline backend operations, optimize data processing, improve API response times, and ensure reliable communication between frontend and backend services.
+- Integrated **Amazon SP-API, Amazon Ads API, UniCommerce ERP**, and multiple marketplace APIs to automate data synchronization, centralize order &amp; inventory operations, and enable unified sales and business analytics.
+- Developed an **AI-driven dynamic pricing engine** leveraging sales velocity, inventory levels, demand patterns, and configurable pricing rules — automating pricing decisions, optimizing stock movement, and reducing manual intervention.
+- Automated inventory planning through **DRR tracking, inventory health scoring, purchase order generation**, and **AWS-based infrastructure (EC2, Lambda, S3, CloudWatch)**.
 
-<div>
-  <p align='center'><b>🏆 Github Achievements</b></p><br/>
-  <p align="center"> <a href="https://github.com/Abhishek-Dewangan"><img src="https://github-profile-trophy.vercel.app/?username=Abhishek-Dewangan&margin-w=5&theme=radical" alt="Abhishek" /></a> </p>
-</div>
+### ⚡ Software Engineer · CrioDo
+**`Apr 2023 – Oct 2023` · `Bengaluru, India`**
 
- <hr>
+- Resolved production bugs and implemented validation mechanisms to prevent duplicate operations, improve application stability, and ensure data consistency.
+- Collaborated in release management, code reviews, and debugging activities while following clean coding practices and maintainable development standards.
+
+### 🎓 Full Stack Developer Trainee · Masai School
+**`Jan 2022 – Mar 2023` · `Bengaluru, India`**
+
+- Developed and deployed full-stack web applications featuring authentication, CRUD operations, responsive interfaces, and third-party API integrations.
+- Built backend services and database schemas, implementing REST APIs, data management, and application deployment workflows.
+
+</details>
+
+<details>
+<summary><b>🎓 Education</b></summary>
+<br/>
+
+| **Degree** | **Institution** | **Timeline** |
+| :-- | :-- | :-- |
+| **Master of Science (M.Sc.)** | Guru Ghasidas University, Bilaspur | `Jul 2018 – May 2020` |
+| **Bachelor of Science (B.Sc.)** | Guru Ghasidas University, Bilaspur | `Jul 2015 – May 2018` |
+
+</details>
+
+---
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/Abhishek-Dewangan">
+    <img src="https://github-readme-stats.vercel.app/api?username=Abhishek-Dewangan&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&border_radius=14" height="180" alt="Abhishek's GitHub Stats" />
+  </a>
+  <a href="https://github.com/Abhishek-Dewangan">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-Dewangan&layout=compact&langs_count=8&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_radius=14" height="180" alt="Abhishek's Top Languages" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Abhishek-Dewangan&theme=tokyonight&hide_border=true&background=0D1117&border=0D1117&stroke=1E293B&ring=38BDF8&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" alt="Abhishek's GitHub Streak" />
+</p>
+
+---
+
+<p align="center">
+  <img src="./Image/footer.svg" alt="Let's connect and build something impactful together" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Abhishek-Dewangan&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views" />
+</p>

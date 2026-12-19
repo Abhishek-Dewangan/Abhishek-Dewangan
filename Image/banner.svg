@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Abhishek Dewangan — Software Engineer</title>
+  <desc id="desc">Hero banner for Abhishek Dewangan, Software Engineer specialising in backend engineering, cloud and GenAI.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="55%" stop-color="#0A0F24"/>
+      <stop offset="100%" stop-color="#0D1030"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="45%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#E879F9" stop-opacity="0.7"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .float-a { animation: floatA 9s ease-in-out infinite; }
+    .float-b { animation: floatB 11s ease-in-out infinite; }
+    .blink { animation: blink 1.2s steps(1, end) infinite; }
+    .shine { animation: shine 5s ease-in-out infinite; }
+    @keyframes floatA { 0%,100% { transform: translate(0,0); } 50% { transform: translate(18px,-14px); } }
+    @keyframes floatB { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-20px,12px); } }
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    @keyframes shine { 0%,100% { opacity: 0.85; } 50% { opacity: 1; } }
+  </style>
+
+  <!-- Background -->
+  <rect width="1280" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="24" fill="url(#grid)"/>
+
+  <!-- Ambient glows -->
+  <circle class="float-a" cx="180" cy="90" r="230" fill="url(#glowA)"/>
+  <circle class="float-b" cx="1110" cy="360" r="260" fill="url(#glowB)"/>
+  <circle class="float-b" cx="640" cy="430" r="220" fill="url(#glowC)"/>
+
+  <!-- Subtle frame -->
+  <rect x="1.5" y="1.5" width="1277" height="417" rx="23" fill="none" stroke="#334155" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Top-left status pill -->
+  <g transform="translate(72, 56)">
+    <rect width="238" height="34" rx="17" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.5"/>
+    <circle cx="20" cy="17" r="4.5" fill="#34D399"/>
+    <circle cx="20" cy="17" r="8" fill="#34D399" fill-opacity="0.18" class="shine"/>
+    <text x="36" y="22" class="sans" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#A5F3FC">SOFTWARE ENGINEER</text>
+  </g>
+
+  <!-- Name -->
+  <text x="72" y="166" class="sans" font-size="68" font-weight="800" letter-spacing="-1" fill="url(#nameGrad)" filter="url(#softGlow)">ABHISHEK</text>
+  <text x="72" y="238" class="sans" font-size="68" font-weight="800" letter-spacing="-1" fill="url(#nameGrad)" filter="url(#softGlow)">DEWANGAN</text>
+
+  <!-- Subtitle -->
+  <text x="74" y="280" class="sans" font-size="20.5" font-weight="600" fill="#CBD5E1">Backend Engineering <tspan fill="#38BDF8">•</tspan> Cloud <tspan fill="#A78BFA">•</tspan> GenAI</text>
+
+  <!-- Chips -->
+  <g class="sans" font-size="13" font-weight="700" letter-spacing="1.1">
+    <g transform="translate(72, 312)">
+      <rect width="130" height="34" rx="10" fill="#0F172A" stroke="#334155"/>
+      <text x="65" y="22" text-anchor="middle" fill="#67E8F9">4+ YRS EXP</text>
+    </g>
+    <g transform="translate(214, 312)">
+      <rect width="176" height="34" rx="10" fill="#0F172A" stroke="#334155"/>
+      <text x="88" y="22" text-anchor="middle" fill="#C4B5FD">BENGALURU, IN</text>
+    </g>
+    <g transform="translate(402, 312)">
+      <rect width="212" height="34" rx="10" fill="#0F172A" stroke="#334155"/>
+      <text x="106" y="22" text-anchor="middle" fill="#F0ABFC">BUILD • SHIP • SCALE</text>
+    </g>
+  </g>
+
+  <!-- Code panel -->
+  <g transform="translate(690, 44)">
+    <rect width="530" height="332" rx="18" fill="url(#panel)" stroke="url(#panelStroke)" stroke-width="1.5"/>
+    <!-- Panel header -->
+    <path d="M 18 0 H 512 A 18 18 0 0 1 530 18 V 44 H 0 V 18 A 18 18 0 0 1 18 0 Z" fill="#0B1224"/>
+    <line x1="0" y1="44" x2="530" y2="44" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="24" cy="22" r="5.5" fill="#F87171"/>
+    <circle cx="44" cy="22" r="5.5" fill="#FBBF24"/>
+    <circle cx="64" cy="22" r="5.5" fill="#34D399"/>
+    <text x="265" y="27" text-anchor="middle" class="mono" font-size="13" fill="#64748B">abhishek.ts</text>
+
+    <!-- Code -->
+    <g class="mono" font-size="15.5">
+      <text x="28" y="78" fill="#E2E8F0"><tspan fill="#C084FC">const</tspan> <tspan fill="#67E8F9">abhishek</tspan> = {</text>
+      <text x="28" y="106" fill="#E2E8F0">  <tspan fill="#93C5FD">role</tspan>: <tspan fill="#86EFAC">"Software Engineer"</tspan>,</text>
+      <text x="28" y="134" fill="#E2E8F0">  <tspan fill="#93C5FD">experience</tspan>: <tspan fill="#86EFAC">"4+ years"</tspan>,</text>
+      <text x="28" y="162" fill="#E2E8F0">  <tspan fill="#93C5FD">stack</tspan>: [<tspan fill="#FDBA74">"Node.js"</tspan>, <tspan fill="#FDBA74">"TypeScript"</tspan>, <tspan fill="#FDBA74">"React"</tspan>],</text>
+      <text x="28" y="190" fill="#E2E8F0">  <tspan fill="#93C5FD">cloud</tspan>: [<tspan fill="#FDBA74">"AWS"</tspan>, <tspan fill="#FDBA74">"Lambda"</tspan>, <tspan fill="#FDBA74">"EC2"</tspan>, <tspan fill="#FDBA74">"S3"</tspan>],</text>
+      <text x="28" y="218" fill="#E2E8F0">  <tspan fill="#93C5FD">ai</tspan>: [<tspan fill="#FDBA74">"LLMs"</tspan>, <tspan fill="#FDBA74">"Claude Code"</tspan>, <tspan fill="#FDBA74">"Prompt Eng."</tspan>],</text>
+      <text x="28" y="246" fill="#E2E8F0">  <tspan fill="#93C5FD">focus</tspan>: <tspan fill="#86EFAC">"Scalable systems + impact"</tspan>,</text>
+      <text x="28" y="274" fill="#E2E8F0">};</text>
+      <text x="28" y="310" fill="#475569"><tspan fill="#34D399">➜</tspan> ready to build <tspan fill="#67E8F9">•</tspan> measure <tspan fill="#67E8F9">•</tspan> optimize<span class="blink" fill="#67E8F9">▌</span></text>
+    </g>
+  </g>
+</svg>
