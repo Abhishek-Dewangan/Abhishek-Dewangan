@@ -35,19 +35,8 @@
 ## 🧰 Tech I Ship With
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,express,react,redux,tailwind,postgres,mongodb,aws,linux,git,githubactions,nginx,openai&perline=8&theme=dark" alt="Tech stack icons" />
+  <img src="./Image/tech-marquee.svg" alt="Animated scrolling marquee of technical skills: JavaScript, TypeScript, Python, SQL, Node.js, Express.js, REST APIs, Microservices, Backend-for-Frontend, JWT, Authentication, React, Redux, Tailwind, Bootstrap, Material UI, PostgreSQL, MongoDB, Sequelize, Mongoose, AWS, Linux, Git, GitHub Actions, Nginx, PM2, CI/CD, GenAI, LLM APIs, OpenAI API, Prompt Engineering, Claude Code, Cursor AI, ChatGPT, Puppeteer, n8n, System Design, Distributed Systems and more" width="100%" />
 </p>
-
-| **Area** | **Stack** |
-| :-- | :-- |
-| 💻 **Languages** | `JavaScript (ES6+)` `TypeScript` `Python` `SQL` |
-| ⚙️ **Backend** | `Node.js` `Express.js` `REST APIs` `Microservices` `Backend-for-Frontend` `JWT` `Authentication & Authorization` |
-| 🎨 **Frontend** | `React.js` `Redux` `Redux Toolkit` `HTML5` `CSS3` `Tailwind CSS` `Bootstrap` `Material UI` `Responsive Design` |
-| 🗄️ **Databases** | `PostgreSQL` `MongoDB` `Sequelize ORM` `Mongoose ODM` `Database Design` `Query Optimization` `Indexing` |
-| ☁️ **Cloud & DevOps** | `AWS EC2` `AWS Lambda` `AWS S3` `API Gateway` `CloudWatch` `Linux` `Git` `GitHub Actions` `Nginx` `PM2` `CI/CD` |
-| 🧠 **GenAI & AI Dev** | `LLM APIs` `OpenAI API` `Prompt Engineering` `AI-Assisted Development` `Claude Code` `Cursor AI` `ChatGPT` |
-| 🤖 **Automation** | `Puppeteer` `n8n` `Third-Party API Integration` `Data Extraction` `Workflow Automation` |
-| 🏗️ **Architecture** | `System Design` `Distributed Systems` `Event-Driven Architecture` `API Design` `Scalable Systems` `Auth Security` `Performance Optimization` |
 
 ---
 
